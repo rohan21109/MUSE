@@ -1,0 +1,71 @@
+{
+  "playlists": [],
+  "folders": [],
+  "favorites": {
+    "tracks": [],
+    "albums": [],
+    "artists": []
+  },
+  "history": [
+    {
+      "id": "a2185f24-411c-4090-9c08-89934dd9644d",
+      "track": {
+        "title": "Protokoll 180",
+        "artists": [
+          {
+            "name": "SYNTHETIKAOS",
+            "roles": [
+              "main"
+            ],
+            "source": {
+              "provider": "audius",
+              "id": "Jb3aNWo"
+            }
+          }
+        ],
+        "durationMs": 230000,
+        "artwork": {
+          "items": [
+            {
+              "url": "https://v.monophonic.digital/content/baeaaaiqseb7pvyzn4o5p77carbhah6deozt3u7f5civz5kj4u356dtadhh6uy/150x150.jpg",
+              "width": 150,
+              "height": 150,
+              "purpose": "thumbnail"
+            },
+            {
+              "url": "https://v.monophonic.digital/content/baeaaaiqseb7pvyzn4o5p77carbhah6deozt3u7f5civz5kj4u356dtadhh6uy/480x480.jpg",
+              "width": 480,
+              "height": 480,
+              "purpose": "cover"
+            },
+            {
+              "url": "https://v.monophonic.digital/content/baeaaaiqseb7pvyzn4o5p77carbhah6deozt3u7f5civz5kj4u356dtadhh6uy/1000x1000.jpg",
+              "width": 1000,
+              "height": 1000,
+              "purpose": "background"
+            }
+          ]
+        },
+        "tags": [
+          "Techno"
+        ],
+        "source": {
+          "provider": "audius",
+          "id": "1OOmy53"
+        }
+      },
+      "playedAtIso": "2026-12-12T16:36:19.030Z",
+      "durationPlayedMs": 230000
+    }
+  ],
+  "verifications": {},
+  "localFolders": [],
+  "disabledProviders": [],
+  "installedExtensions": [
+    "audius",
+    "itunes",
+    "lrclib",
+    "local",
+    "muse-studio"
+  ]
+}
